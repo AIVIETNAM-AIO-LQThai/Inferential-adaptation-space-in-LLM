@@ -1,0 +1,99 @@
+{
+  "PRIMARY": [
+    0.1,
+    0.6,
+    1.0
+  ],
+  "PAIRS": [
+    [
+      0.1,
+      1.0
+    ],
+    [
+      0.6,
+      1.0
+    ],
+    [
+      1.0,
+      0.1
+    ],
+    [
+      1.0,
+      0.6
+    ]
+  ],
+  "TASKS": [
+    "math",
+    "race"
+  ],
+  "SEEDS": [
+    11,
+    23,
+    37
+  ],
+  "DATA_SEED": 2026,
+  "MAX_LEN": 512,
+  "MICRO_BATCH": 4,
+  "TRAIN_BATCH": 16,
+  "DIAG_BATCH": 8,
+  "DIAG_REPEATS": 8,
+  "EVAL_EXAMPLES": 64,
+  "CONTEXT_EXAMPLES": 8,
+  "GEOMETRY_TOKENS": 256,
+  "ANCHOR_STEPS": 500,
+  "LR_GRID": [
+    1e-05,
+    3e-05,
+    6e-05,
+    0.0001
+  ],
+  "BASE_LR": 1e-05,
+  "BETAS": [
+    0.9,
+    0.95
+  ],
+  "EPS": 1e-08,
+  "FT_WD": 0.0,
+  "FD_H": 1.0,
+  "FD_SCALES": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "N_SHUFFLES": 200,
+  "STEP_SCALES": [
+    0.25,
+    0.5,
+    1.0,
+    2.0
+  ],
+  "EQUIV_RESIDUAL": 0.05,
+  "ANCHOR_MIN_GAP": 0.01,
+  "GAP_FRACTION": 0.1,
+  "SYMMETRY_KL_LIMIT": 1e-07,
+  "SYMMETRY_GRAD_LIMIT": 0.02,
+  "SYMMETRY_STEP_FRACTION": 0.05,
+  "IDENTITY_PARAMETER_TOL": 1e-05,
+  "IDENTITY_STEPS": 10,
+  "TRAJECTORY_POINTS": [
+    0,
+    1,
+    10,
+    50,
+    100,
+    250,
+    500
+  ],
+  "RUN_SWEEP_REEVAL": false,
+  "RUN_HISTORICAL": true,
+  "RUN_FP32_SYMMETRY": true,
+  "RUN_BF16_SENSITIVITY": true,
+  "RUN_TRAJECTORIES": true,
+  "RUN_BENCHMARK": true,
+  "BENCHMARK_N": 64,
+  "torch": "2.8.0+cpu",
+  "python": "3.12.4",
+  "dtype": "torch.float32",
+  "device": "cpu"
+}

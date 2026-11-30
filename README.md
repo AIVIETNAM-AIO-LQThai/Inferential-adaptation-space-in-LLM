@@ -2,9 +2,15 @@
 
 ## Set up
 
+python 3.12 (x64)
+
 `git clone https://github.com/AIVIETNAM-AIO-LQThai/Inferential-adaptation-space-in-LLM.git`
 
 `cd Inferential-adaptation-space-in-LLM`
+
+You can either create a separate environment or change the existing Python environment by first:
+
+`python -m pip uninstall torch torchvision torchaudio -y`
 
 `python -m pip install -r requirements.txt`
 

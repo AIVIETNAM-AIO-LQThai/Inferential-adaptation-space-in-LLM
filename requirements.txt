@@ -1,5 +1,10 @@
+# Python 3.12 (64-bit); NVIDIA CUDA 12.8 PyTorch wheels
+# Prefer a fresh virtual environment. See README setup.
+--extra-index-url https://download.pytorch.org/whl/cu128
+
 # Model training and automatic differentiation
-torch==2.8.0
+torch==2.8.0+cu128
+torchvision==0.23.0+cu128
 transformers==4.55.3
 accelerate==1.10.1
 safetensors==0.6.2
@@ -25,4 +30,7 @@ seaborn==0.13.2
 # Notebook environment and experiment utilities
 jupyterlab==4.4.6
 ipykernel==6.30.1
+ipython==9.11.0
+ipywidgets==8.1.8
+tabulate==0.10.0
 tqdm==4.67.1
